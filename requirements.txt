@@ -1,0 +1,11 @@
+apify-client>=3.6,<4
+exa-py>=2.30,<3
+yfinance>=1.8
+pandas>=2.2
+numpy>=2.0
+scikit-learn>=1.5
+requests>=2.32
+python-dotenv>=1.0
+pydantic>=2.7
+# optional: Claude sentiment scoring (USE_CLAUDE=1)
+anthropic>=1.0

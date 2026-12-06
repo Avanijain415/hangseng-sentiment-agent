@@ -1,0 +1,283 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>HK &amp; KR Social Sentiment Report</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script><style>
+.viz-root{color-scheme:light;--surface-1:#ffffff;--page:#f9f9f9;--text-primary:#191919;--text-secondary:#666666;
+--grid:#e7e7e7;--axis:#c2c2c2;--border:rgba(11,11,11,.10);
+--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;
+--bull:#2370cd;--bear:#dc3c3d;--neutral:#9c9c9c;--good:#006c10}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;
+--surface-1:#191919;--page:#0b0b0b;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#303030;--axis:#474747;
+--border:rgba(255,255,255,.10);--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;
+--bull:#519ced;--bear:#eb6263;--neutral:#777;--good:#53c556}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#191919;--page:#0b0b0b;--text-primary:#efefef;
+--text-secondary:#9c9c9c;--grid:#303030;--axis:#474747;--border:rgba(255,255,255,.10);--s1:#338ced;--s2:#e76624;
+--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--bull:#519ced;--bear:#eb6263;--neutral:#777;--good:#53c556}
+body{margin:0}
+.viz-root{background:var(--page);color:var(--text-primary);font:14px/1.45 system-ui,-apple-system,"Segoe UI",
+"Noto Sans KR","Noto Sans TC",sans-serif;padding:28px clamp(12px,3vw,40px);min-height:100vh}
+h1{font-size:24px;margin:0 0 4px} h2{font-size:19px;margin:36px 0 10px} h3{font-size:15px;margin:0 0 8px}
+.sub{color:var(--text-secondary)} a{color:var(--s1)}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:16px;margin:12px 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:12px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:7px 8px;border-bottom:1px solid var(--grid);text-align:right;white-space:nowrap}
+th{color:var(--text-secondary);font-weight:600;font-size:12px}
+td:first-child,th:first-child,td.l,th.l{text-align:left}
+.tag{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600;border:1px solid}
+.Bullish{color:var(--bull);border-color:var(--bull)} .Bearish{color:var(--bear);border-color:var(--bear)}
+.Neutral{color:var(--text-secondary);border-color:var(--neutral)}
+.LONG{color:var(--bull);border-color:var(--bull)} .SHORT{color:var(--bear);border-color:var(--bear)}
+.FLAT{color:var(--text-secondary);border-color:var(--neutral)}
+.bar{display:inline-block;height:8px;border-radius:4px;vertical-align:middle}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13px}
+.kv span:nth-child(odd){color:var(--text-secondary)}
+.post{font-size:12.5px;border-left:2px solid var(--grid);padding:2px 8px;margin:6px 0;color:var(--text-primary)}
+.note{font-size:12.5px;color:var(--text-secondary)}
+.warn{border-left:3px solid #fbb315;padding:6px 10px;background:var(--surface-1);font-size:13px;margin:8px 0}
+.toggle{float:right;font-size:12px;background:var(--surface-1);color:var(--text-primary);border:1px solid var(--border);
+border-radius:6px;padding:4px 10px;cursor:pointer}
+.chart{height:300px}
+</style></head>
+<body><div class="viz-root"><button class=toggle onclick="toggleTheme()">Light / dark</button>
+<h1>Social Sentiment → n+1 Price Report</h1>
+<div class=sub>Run 20261206T064922Z · window 2026-11-26 06:49 → 2026-12-06 06:49 UTC ·
+scraping: direct · sentiment engine: lexicon · not investment advice</div>
+
+<h2>HKEX <span class=sub style="font-size:14px;font-weight:400">· sources: lihkg, telegram · posts none</span></h2>
+<div class=warn>No posts from <b>lihkg, telegram</b> this run (needs APIFY_TOKEN: these sites are scraped with Apify's hosted browsers). Rankings and forecasts for affected tickers rely on the remaining sources.</div>
+<div class=card><h3>Ranking: social mentions → sentiment → direction</h3><table><tr><th class=l>Ticker</th><th class=l>Name</th><th>Est. mentions</th><th>Posts</th><th>Sentiment</th><th>Direction</th><th>Bull share</th><th>Holders</th><th>Last (HKD)</th><th>1d</th><th>n+1 forecast</th><th>±1σ range</th><th>Support</th><th>Resistance</th><th>Position</th></tr><tr><td><b>3690.HK</b></td><td class=l>Meituan</td><td>0</td><td>0</td><td>+0.10 <span class="bar" style="width:4px;background:var(--bull)"></span></td><td><span class='tag Bullish'>▲ Bullish</span></td><td>–</td><td>–</td><td>63.95</td><td>-1.5%</td><td><b>63.96</b> <span class=note>(+0.02%)</span></td><td>63.07 – 64.85</td><td>63.65</td><td>69.18</td><td><span class='tag FLAT'>FLAT</span></td></tr><tr><td><b>1810.HK</b></td><td class=l>Xiaomi</td><td>0</td><td>0</td><td>+0.07 <span class="bar" style="width:2px;background:var(--bull)"></span></td><td><span class='tag Bullish'>▲ Bullish</span></td><td>–</td><td>–</td><td>24.02</td><td>-1.7%</td><td><b>24.02</b> <span class=note>(+0.01%)</span></td><td>23.69 – 24.36</td><td>23.58</td><td>25.66</td><td><span class='tag FLAT'>FLAT</span></td></tr><tr><td><b>0005.HK</b></td><td class=l>HSBC Holdings</td><td>0</td><td>0</td><td>+0.07 <span class="bar" style="width:2px;background:var(--bull)"></span></td><td><span class='tag Bullish'>▲ Bullish</span></td><td>–</td><td>–</td><td>129.20</td><td>-2.3%</td><td><b>129.20</b> <span class=note>(-0.00%)</span></td><td>127.40 – 130.99</td><td>126.10</td><td>131.00</td><td><span class='tag FLAT'>FLAT</span></td></tr><tr><td><b>9988.HK</b></td><td class=l>Alibaba</td><td>0</td><td>0</td><td>-0.01 <span class="bar" style="width:2px;background:var(--neutral)"></span></td><td><span class='tag Neutral'>● Neutral</span></td><td>–</td><td>–</td><td>83.75</td><td>-2.8%</td><td><b>83.77</b> <span class=note>(+0.02%)</span></td><td>82.60 – 84.93</td><td>79.50</td><td>88.98</td><td><span class='tag FLAT'>FLAT</span></td></tr><tr><td><b>0700.HK</b></td><td class=l>Tencent</td><td>0</td><td>0</td><td>-0.17 <span class="bar" style="width:6px;background:var(--bear)"></span></td><td><span class='tag Bearish'>▼ Bearish</span></td><td>–</td><td>–</td><td>334.40</td><td>-2.2%</td><td><b>334.37</b> <span class=note>(-0.01%)</span></td><td>329.73 – 339.02</td><td>333.00</td><td>359.80</td><td><span class='tag FLAT'>FLAT</span></td></tr></table>
+<div class=note style="margin-top:6px">Est. mentions = scraped posts scaled by the posting rate where the board was
+sampled rather than fully crawled. Holders = share of Naver posts from brokerage-verified holders (KRX only).</div></div>
+<div class=grid2>
+ <div class=card><h3>Social mentions, last 10 days</h3><div id="m_HKEX" class=chart><div class=note style='padding:40px 0;text-align:center'>No social posts for this exchange in this run.</div></div></div>
+ <div class=card><h3>Net sentiment (social 70% + news 30%)</h3><div id="s_HKEX" class=chart><div class=note style='padding:40px 0;text-align:center'>No social posts for this exchange in this run.</div></div></div>
+</div>
+<div class=grid2>
+ <div class=card><h3>Daily engagement-weighted sentiment, per session</h3><div id="d_HKEX" class=chart><div class=note style='padding:40px 0;text-align:center'>No social posts for this exchange in this run.</div></div></div>
+ <div class=card><h3>Walk-forward check: predicted vs actual next-day return</h3>
+  <div id="o_HKEX" class=chart></div></div>
+</div>
+<div class=card><h3>Out-of-sample accuracy (walk-forward, each prediction fit only on data before it)</h3><table><tr><th class=l>Model</th><th>n</th><th>MAE</th><th>RMSE</th><th>Direction hit</th></tr><tr><td>Random walk</td><td>20</td><td>1.83%</td><td>2.12%</td><td>–</td></tr><tr><td>Technical</td><td>20</td><td>1.84%</td><td>2.13%</td><td>35%</td></tr><tr><td>Technical + sentiment</td><td>20</td><td>1.84%</td><td>2.13%</td><td>35%</td></tr></table>
+<div class=note style="margin-top:6px">Random walk = tomorrow's close equals today's. With ~5 test sessions per ticker
+these numbers are indicative, not statistically significant; `python run.py check` grows the live track record.</div></div>
+<div class=grid3><div class=card><h3>3690.HK · Meituan
+      <span class='tag Bullish' style='float:right'>Bullish</span></h3>
+      <div class=kv>
+        <span>Price</span><span>63.95 HKD (bar 2026-12-04, -1.54%)</span>
+        <span>n+1 forecast</span><span><b>63.96</b> (+0.02%;
+          technical only +0.02%)</span>
+        <span>Sentiment</span><span>social – · news 0.10 · blended 0.10
+          · trend 0.00</span>
+        <span>Since last close</span><span>– (0 posts after the 2026-12-04 close)</span>
+        <span>Support / Resistance</span><span>63.65 / 69.18 (pivot 64.02)</span>
+        <span>Crowd price magnets</span><span>–</span>
+        <span>Position</span><span>FLAT: model and crowd disagree, or the edge is below noise</span>
+        <span>Sources</span><span>– (0 posts)</span>
+      </div>
+      <h3 style="margin-top:12px">Most influential posts</h3><div class=note>No social posts in window.</div>
+      <h3 style="margin-top:12px">News (Exa; Google News RSS when no key)</h3><div class=post>[google-news-rss +0.29] <a href='https://news.google.com/rss/articles/CBMiSkFVX3lxTE9yS3ppNFFxX3Z5Q0t0aVBNTGZ2N1QyVm9FdjZHTXRVTFF6bTdVbGhpX0JtN2YxSzU1UmRkNXpmQk1XRHFZWlBPMFh3?oc=5' target=_blank rel=noopener>Meituan Stock Price Forecast. Should You Buy MPNGY? - StockInvest.us</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrYzZmRUhPYmFQdkJQYVZEUmV3U29aemd1ZFNuYWJqMGVEZUtZcmJfOUF1X0FER3hLU2h3dDU4N0h3OWNjTmR4QXgtcmlHeW9Cd3pldkw0OXhrMGM4M1E?oc=5' target=_blank rel=noopener>Meituan (3690.HK) interactive stock chart - Yahoo Finance UK</a></div><div class=post>[google-news-rss -0.50] <a href='https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVU83N2EyRXp3Z1FQNXRZVW1yeVNMc0E2VWJMVDV1VVdhdUtJY1dDYmFjQXp6OW9QRVVUVWpfWkRCMjR3TFZBVWlpS3Q1bU1VVUtmeEdmX1NqS0pzd2pyXzY4Uk1xbnlBOTljZjFCdXNCMnBNc05JQjJfcTNwYnM1TUJhOTY3ckMz?oc=5' target=_blank rel=noopener>Meituan Stock Slides 1.5% in Hong Kong - Moomoo</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMinAFBVV95cUxNeEladC1YNUVZbDdDWjNPdGxiSFhGVTNudF9sbjlnRFVCX1psMFhvb1ZVV0FXRWY5b2R3dW5iZ3ZUVFVWSzRGNmxGMEdnT09pQ0t2OHhZQ3VMQWRfcEVINjI0clE4OVdWQ0JuQUJlbi1ucnd4WUFVSm1lN1VLWmd0YWRJVWh4M0dRcmlQZ2xvN194bHVVQjdYTW9hd1o?oc=5' target=_blank rel=noopener>Why is Meituan stock gaining today? - Investing.com</a></div></div><div class=card><h3>1810.HK · Xiaomi
+      <span class='tag Bullish' style='float:right'>Bullish</span></h3>
+      <div class=kv>
+        <span>Price</span><span>24.02 HKD (bar 2026-12-04, -1.72%)</span>
+        <span>n+1 forecast</span><span><b>24.02</b> (+0.01%;
+          technical only +0.01%)</span>
+        <span>Sentiment</span><span>social – · news 0.07 · blended 0.07
+          · trend 0.00</span>
+        <span>Since last close</span><span>– (0 posts after the 2026-12-04 close)</span>
+        <span>Support / Resistance</span><span>23.58 / 25.66 (pivot 24.21)</span>
+        <span>Crowd price magnets</span><span>–</span>
+        <span>Position</span><span>FLAT: model and crowd disagree, or the edge is below noise</span>
+        <span>Sources</span><span>– (0 posts)</span>
+      </div>
+      <h3 style="margin-top:12px">Most influential posts</h3><div class=note>No social posts in window.</div>
+      <h3 style="margin-top:12px">News (Exa; Google News RSS when no key)</h3><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMiU0FVX3lxTE9icWFud1pJR2ZLMlk3SW9YM2hLbXpBa2tCVS1ZaGRLeGpPTkUxX2ZQWUJwY0RBVzdmM2N3NjJDNEtvQVh4a3JNcDZzQWFfZlluRGlz?oc=5' target=_blank rel=noopener>Xiaomi Corporation (3CP.F) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada</a></div><div class=post>[google-news-rss +0.29] <a href='https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qVnMybjZxNzNTV05RNXlORDVUVjJMTGhUTVJJdFJRQXVscFBBaFpSY3NJeVl1NlJDZGFKV004TW9yM29xNnA0cUFHemU?oc=5' target=_blank rel=noopener>HKG:1810 - Xiaomi Stock Price Forecast. Should You Buy 1810.HK? - StockInvest.us</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMimwFBVV95cUxPYlR1ak5ZNW1DQU1BYVRpbmszOGJFZUJIMUw5R01XQ01KMExwb29kZzhnTk1sdUctd2NQZkwybkJzTXp1WlpWQ3k3bHc5VjVhUHNxQ2V0eHJ3OWhEWG9fQU5BVVhtYUtsQTQxWlQyWjEwY0Jmcl83Q0FQTkVsUzhMNDhFSnBJeGUtZzdrUmFETmVnRHFxZ3hvdEoxUQ?oc=5' target=_blank rel=noopener>Why is Xiaomi stock sliding today? - Investing.com</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMikgJBVV95cUxPNmllOVNGV01Mb0g5b1lHbzNmYl9rdGhXWGJYLW9UR2UxMTc5TmhGXzJtbkk5VmhzM2JUOFFHT0J3bVNnQkNaWlF1LU91ZGJGOFVxMWxtc0dzaHdtYTExUmN2bXNWS0xrSjJCdEFsWmdCZG5LeDRkWGRfMXltWHhuVjVCUXVwWGYxeWQ1UUdmX2RiVzNIQjJiT0tUY2dYMHlwMGh3dXpwV2ROekItdXlGNWhUT0dvYnRZdEthb0xXdHJyRFJDd25SQTJYa2hGUTBqcjFzdXI5YUZkS3ExZnV2WXNOeFRNbGF6SjBVZ004LWo5QlFjbGZiMjVaajBPN2FYS2xfZmdoZEJ0bHRzeXdhR3BR?oc=5' target=_blank rel=noopener>Lei Jun: Xiaomi Auto Thanksgiving Limited-Time Car Purchase Offer Includes Free Xiaomi AI Glasses With In-Stock Vehicle Purchase - TradingView</a></div></div><div class=card><h3>0005.HK · HSBC Holdings
+      <span class='tag Bullish' style='float:right'>Bullish</span></h3>
+      <div class=kv>
+        <span>Price</span><span>129.20 HKD (bar 2026-12-04, -2.27%)</span>
+        <span>n+1 forecast</span><span><b>129.20</b> (-0.00%;
+          technical only -0.00%)</span>
+        <span>Sentiment</span><span>social – · news 0.07 · blended 0.07
+          · trend 0.00</span>
+        <span>Since last close</span><span>– (0 posts after the 2026-12-04 close)</span>
+        <span>Support / Resistance</span><span>126.10 / 131.00 (pivot 130.13)</span>
+        <span>Crowd price magnets</span><span>–</span>
+        <span>Position</span><span>FLAT: model and crowd disagree, or the edge is below noise</span>
+        <span>Sources</span><span>– (0 posts)</span>
+      </div>
+      <h3 style="margin-top:12px">Most influential posts</h3><div class=note>No social posts in window.</div>
+      <h3 style="margin-top:12px">News (Exa; Google News RSS when no key)</h3><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VUlBsUWJId3ZwZ2I0dUhCbEI1bzRwMzFCczEyVjhqS0VJUmRUby00cDZtMDNTNzZxQXpsRE9HZTVsOEdHRlBycnJvTU5Ra2RIaVE?oc=5' target=_blank rel=noopener>HSBC Holdings plc (HSBC) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada</a></div><div class=post>[google-news-rss +0.29] <a href='https://news.google.com/rss/articles/CBMiSEFVX3lxTE93SDNRSjc0T2loNC1BdXpTVGRZTzZ1U3hfN181MmFMblRJa0s5R3J2Tjc4cWZ1UlJxenNUZWN6elVXd0hvSkVhSw?oc=5' target=_blank rel=noopener>Hsbc Holdings Stock Price Forecast. Should You Buy HSBC? - StockInvest.us</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SUFBmTGlTRnBVWm41aHNsczRGdjZvLVlaVTJtbmFLUGhSX3ZOa3lRVHhzTldubUhDejM2NER3aVVaSWQyZC1fV1R3YUYtQ05XamRCZ0p3?oc=5' target=_blank rel=noopener>HSBC Holdings plc (0005.HK) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMipwFBVV95cUxONk8zQTF5LTQ3YUtVU2tYMkYtaHNxUjN3bmhreE16NUh6Rk9mV1VmTzI1Z1hlT2swbkJpLXJISGJSMmljTGJfTVd6TGQ0LXNycEpWUWZlV1FROFRydDJJS0U3dU1Fa0FLX21Qd1lBOFNDVUtERzVQUmJRUXhadFlFWVg4YXpORExpdVhDRk1YNFBLemgwS1hIUDlwamJOQktVbUJKRzNoVQ?oc=5' target=_blank rel=noopener>HSBC Holdings (00005.HK) repurchased 150,000 shares on the Hong Kong Stock Exchange. - Moomoo</a></div></div><div class=card><h3>9988.HK · Alibaba
+      <span class='tag Neutral' style='float:right'>Neutral</span></h3>
+      <div class=kv>
+        <span>Price</span><span>83.75 HKD (bar 2026-12-04, -2.84%)</span>
+        <span>n+1 forecast</span><span><b>83.77</b> (+0.02%;
+          technical only +0.02%)</span>
+        <span>Sentiment</span><span>social – · news -0.01 · blended -0.01
+          · trend 0.00</span>
+        <span>Since last close</span><span>– (0 posts after the 2026-12-04 close)</span>
+        <span>Support / Resistance</span><span>79.50 / 88.98 (pivot 84.73)</span>
+        <span>Crowd price magnets</span><span>–</span>
+        <span>Position</span><span>FLAT: model and crowd disagree, or the edge is below noise</span>
+        <span>Sources</span><span>– (0 posts)</span>
+      </div>
+      <h3 style="margin-top:12px">Most influential posts</h3><div class=note>No social posts in window.</div>
+      <h3 style="margin-top:12px">News (Exa; Google News RSS when no key)</h3><div class=post>[google-news-rss +0.29] <a href='https://news.google.com/rss/articles/CBMilwFBVV95cUxPeUU1a2tKR0IzWnZQdG1oRV9mV3NPNWwzUGJqQXhaTFhYaGIxZFFlRXpJbnQyUGZxV29oNnBrR2E1TEQtdHNmU2pTSURoZGdWWHctRUtXd1czQTh6UHVPNHJXelR2bzFMWWkzLXVQSlBiX1ZsZDROTkVzQ3lUazA1Z3FVV1M1aDV1U1JJMG41N3RmLXlZTDVF?oc=5' target=_blank rel=noopener>Alibaba Stock Is Still Near a 52-Week Low. Here&#x27;s Why I&#x27;d Buy Before the End of This Year. - Yahoo Finance</a></div><div class=post>[google-news-rss +0.29] <a href='https://news.google.com/rss/articles/CBMingFBVV95cUxOQ0drbDI5QmRVc1hGMG5KMTREc3FjcHBHeTJDbXB1anIxUjgxVXdRYTM1WThDY29veGxUN1NBS1NmYko5RXdib2JKWTZGSWUtNHRvaU10U2F1NEVVWWN0Nk9lRnBrcy1rT2NPMzhia0FBeGJTNVhzc3dJdllQLU5sNDRWeXZRY193SzFzeG5aVGw1UDFPdmRQY01WVE9mZw?oc=5' target=_blank rel=noopener>Alibaba vs. MercadoLibre: Which International Stock Is a Better Buy for 2027? - Nasdaq</a></div><div class=post>[google-news-rss -0.64] <a href='https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM0FwTHlFNlBMY1BJZ2V1RDhXTW16WVkxeTZPTlVmY3NycGhUd3JGNlgxQlRtUDZxTktacjNnbUsyemJKVjBWdTVNdUQ3U0c0cUxqNGM5STJBMmU4bUJBQi1BeEN6WU91SVJlYmY0eExDcXJmNjBWb2hZVHdPRXl5aE5RUy15bHFJTlUw?oc=5' target=_blank rel=noopener>Alibaba Stock Flashing Bearish Signal After 2026 Low - Finviz</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5' target=_blank rel=noopener>EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier - Reuters</a></div></div><div class=card><h3>0700.HK · Tencent
+      <span class='tag Bearish' style='float:right'>Bearish</span></h3>
+      <div class=kv>
+        <span>Price</span><span>334.40 HKD (bar 2026-12-04, -2.17%)</span>
+        <span>n+1 forecast</span><span><b>334.37</b> (-0.01%;
+          technical only -0.01%)</span>
+        <span>Sentiment</span><span>social – · news -0.17 · blended -0.17
+          · trend 0.00</span>
+        <span>Since last close</span><span>– (0 posts after the 2026-12-04 close)</span>
+        <span>Support / Resistance</span><span>333.00 / 359.80 (pivot 338.20)</span>
+        <span>Crowd price magnets</span><span>–</span>
+        <span>Position</span><span>FLAT: model and crowd disagree, or the edge is below noise</span>
+        <span>Sources</span><span>– (0 posts)</span>
+      </div>
+      <h3 style="margin-top:12px">Most influential posts</h3><div class=note>No social posts in window.</div>
+      <h3 style="margin-top:12px">News (Exa; Google News RSS when no key)</h3><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMipAFBVV95cUxQVXowSlRGYTgtN2xOR1NXQ2RTQy1RN01acDVXRWhYSzRWcWZyOE56SWNPdlYwOUk1Z2x1emtEZGVub3VEWGpjZ1ZBUGN3cXZSbF9XWE9BRkFmVDlsTEgyOVVZSmRCSjhqNWpXVElLWm1mQWlkekxFakliTlFCMHllRWJ6OUEyZmRySWZmREZFUE5USjRpSTRMWHpmcWpmLUhDVDBUQw?oc=5' target=_blank rel=noopener>Tencent Music Entertainment Group (TME) Stock Looks Modestly Undervalued On Cash Flow - Yahoo Finance</a></div><div class=post>[google-news-rss -0.46] <a href='https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGJWV1Uwc3VaYks5YTdla1JJUEtkOFVNWWhsSnlpYkR2bkREbUxxQzZjZzNDX0YtSF9IcnVBYlJGQ2lyMUZEbGJ0QUIyNF9VM1lZOGNzVVE5a19TbXMxRU1pRDlxN3ptTFNVQ0dhTkVzT1BmbVZDa1pKbGVHa0lYX2pEbzZMMmNTdDNZWWhsSW83QXM?oc=5' target=_blank rel=noopener>Tencent Holdings Stock Sheds 1.4% in Hong Kong - Moomoo</a></div><div class=post>[google-news-rss -0.78] <a href='https://news.google.com/rss/articles/CBMizgFBVV95cUxObXh1c21nSE5USTNLeEJ3Mjc2VXlMM1RMeElvT0VQS0hFZVV2UlMtc3pCLUlKVW44V2JaelR2Vzg3TTA3QzdXcnFhOTM1UXQ4NDc3UXN5TmtTb3FxbTcyZ1NkZ1hNSktETkQzYkdWZ1laNEdBUkJCcFA1OFJJRFV6UndPd0hINWUzU0NGLURDM0tldzdUTXJQbE1iRHE3aTY1dnpCdlJZZUMydGRfaDZ0QTU5UlA3Q3k3VHdQNGUtQ2NIVEpkMTM4aTVrUXRuUdIBzgFBVV95cUxOenM5cmpQbmF3RTk2VUxqRTNnOTlBRXozeDhUQ2ZfYXlhb1BfSkZNTHhQYjMwMnRieWJEUGdvNl9ES3hBVkd3VEhhNlN0WWVNY0FSSXhmTkpaeGhuRjVRbGs2ZGE4aGZLOW1FOE9Sd0JWTkNEWWFMMzN3Slg0SHN1QjhSOEVQRTF2RG1JQklQenNZM1RDeGVJSk10eW9ZS1BTWUVGc0wtYW5BdXdiS3ZIc3daRmlaaWlLVHBINHQtSkl5eDBvaUxtYUNVY0RXQQ?oc=5' target=_blank rel=noopener>Why is Big Short trader buying Chinese tech while staying bearish on Nvidia? - South China Morning Post</a></div><div class=post>[google-news-rss -0.42] <a href='https://news.google.com/rss/articles/CBMizAFBVV95cUxPblZKV1dmSFB6bmp2UWpaZ3hKNnM0X1VaSkpHd1ZuVldQMFhxbkpaZzdTYk42aWpzeUdLWlVUQ3FoNkl0Ty1zRnRab2lJdTRRZVNDSk42dXdFSFo1UlhsdXVqUUNiaUxTZnAwemY0LVloQzY2R2VoSWhXQnduZnNZZ204M1JPT3M5bm1kNDJuNEZlb0dOalpHdWRRZ0ZzQlBMOFlGM2N1em1PVWRmb3ktaXJBZmpBQXVMalB0QzBPMFlUeTloalVadXpQbmc?oc=5' target=_blank rel=noopener>Tencent Stocks Slip 1.43% as It Weighs Moving Half Its Nvidia Budget Home - TradingView</a></div></div></div>
+<h2>KRX <span class=sub style="font-size:14px;font-weight:400">· sources: naver, daum · posts daum: 241, naver: 10,135</span></h2>
+
+<div class=card><h3>Ranking: social mentions → sentiment → direction</h3><table><tr><th class=l>Ticker</th><th class=l>Name</th><th>Est. mentions</th><th>Posts</th><th>Sentiment</th><th>Direction</th><th>Bull share</th><th>Holders</th><th>Last (KRW)</th><th>1d</th><th>n+1 forecast</th><th>±1σ range</th><th>Support</th><th>Resistance</th><th>Position</th></tr><tr><td><b>005930.KS</b></td><td class=l>Samsung Electronics</td><td>28,076</td><td>2,560</td><td>+0.03 <span class="bar" style="width:2px;background:var(--neutral)"></span></td><td><span class='tag Neutral'>● Neutral</span></td><td>58%</td><td>7%</td><td>188,800</td><td>-6.1%</td><td><b>190,531</b> <span class=note>(+0.92%)</span></td><td>185,270 – 195,792</td><td>185,976</td><td>204,000</td><td><span class='tag LONG'>LONG</span></td></tr><tr><td><b>000660.KS</b></td><td class=l>SK hynix</td><td>27,166</td><td>2,423</td><td>+0.07 <span class="bar" style="width:2px;background:var(--bull)"></span></td><td><span class='tag Bullish'>▲ Bullish</span></td><td>56%</td><td>9%</td><td>1,253,000</td><td>-6.3%</td><td><b>1,267,888</b> <span class=note>(+1.19%)</span></td><td>1,232,972 – 1,302,805</td><td>1,186,603</td><td>1,314,125</td><td><span class='tag LONG'>LONG</span></td></tr><tr><td><b>035420.KS</b></td><td class=l>NAVER</td><td>4,178</td><td>2,251</td><td>-0.01 <span class="bar" style="width:2px;background:var(--neutral)"></span></td><td><span class='tag Neutral'>● Neutral</span></td><td>60%</td><td>18%</td><td>162,200</td><td>-4.4%</td><td><b>163,114</b> <span class=note>(+0.56%)</span></td><td>158,594 – 167,634</td><td>144,900</td><td>166,000</td><td><span class='tag FLAT'>FLAT</span></td></tr><tr><td><b>005380.KS</b></td><td class=l>Hyundai Motor</td><td>3,367</td><td>2,071</td><td>+0.05 <span class="bar" style="width:2px;background:var(--neutral)"></span></td><td><span class='tag Neutral'>● Neutral</span></td><td>62%</td><td>10%</td><td>269,500</td><td>-3.7%</td><td><b>267,643</b> <span class=note>(-0.69%)</span></td><td>260,133 – 275,153</td><td>264,918</td><td>281,259</td><td><span class='tag FLAT'>FLAT</span></td></tr><tr><td><b>035720.KS</b></td><td class=l>Kakao</td><td>1,006</td><td>1,071</td><td>-0.01 <span class="bar" style="width:2px;background:var(--neutral)"></span></td><td><span class='tag Neutral'>● Neutral</span></td><td>54%</td><td>18%</td><td>30,450</td><td>-4.1%</td><td><b>30,873</b> <span class=note>(+1.39%)</span></td><td>30,025 – 31,722</td><td>28,350</td><td>32,886</td><td><span class='tag LONG'>LONG</span></td></tr></table>
+<div class=note style="margin-top:6px">Est. mentions = scraped posts scaled by the posting rate where the board was
+sampled rather than fully crawled. Holders = share of Naver posts from brokerage-verified holders (KRX only).</div></div>
+<div class=grid2>
+ <div class=card><h3>Social mentions, last 10 days</h3><div id="m_KRX" class=chart></div></div>
+ <div class=card><h3>Net sentiment (social 70% + news 30%)</h3><div id="s_KRX" class=chart></div></div>
+</div>
+<div class=grid2>
+ <div class=card><h3>Daily engagement-weighted sentiment, per session</h3><div id="d_KRX" class=chart></div></div>
+ <div class=card><h3>Walk-forward check: predicted vs actual next-day return</h3>
+  <div id="o_KRX" class=chart></div></div>
+</div>
+<div class=card><h3>Out-of-sample accuracy (walk-forward, each prediction fit only on data before it)</h3><table><tr><th class=l>Model</th><th>n</th><th>MAE</th><th>RMSE</th><th>Direction hit</th></tr><tr><td>Random walk</td><td>20</td><td>2.49%</td><td>3.00%</td><td>–</td></tr><tr><td>Technical</td><td>20</td><td>2.56%</td><td>3.01%</td><td>45%</td></tr><tr><td>Technical + sentiment</td><td>20</td><td>2.38%</td><td>2.79%</td><td>55%</td></tr></table>
+<div class=note style="margin-top:6px">Random walk = tomorrow's close equals today's. With ~5 test sessions per ticker
+these numbers are indicative, not statistically significant; `python run.py check` grows the live track record.</div></div>
+<div class=grid3><div class=card><h3>005930.KS · Samsung Electronics
+      <span class='tag Neutral' style='float:right'>Neutral</span></h3>
+      <div class=kv>
+        <span>Price</span><span>188,800 KRW (bar 2026-12-04, -6.07%)</span>
+        <span>n+1 forecast</span><span><b>190,531</b> (+0.92%;
+          technical only +0.28%)</span>
+        <span>Sentiment</span><span>social 0.04 · news 0.03 · blended 0.03
+          · trend -0.09</span>
+        <span>Since last close</span><span>-0.03 (613 posts after the 2026-12-04 close)</span>
+        <span>Support / Resistance</span><span>185,976 / 204,000 (pivot 195,900)</span>
+        <span>Crowd price magnets</span><span>200,000, 190,000, 210,000</span>
+        <span>Position</span><span>LONG · stop 177,010 · target 204,000 · R:R 1.3</span>
+        <span>Sources</span><span>daum, naver (2,560 posts)</span>
+      </div>
+      <h3 style="margin-top:12px">Most influential posts</h3><div class=post>[naver -1.00] 공매도 청원 부탁해요~ 퍼온 글입니다~&lt;br&gt;1주일간의 심의를 거쳐 공매도 국회청원이 27일부터 시작됐습니다.&lt;br&gt;청원내용에도 있지만, 11월 단 3주간 공매도가 무려 22조이고, 외국인 공매도는 16조로 표면상으로만 75%를 차지하고 있습니다. 대만이 최근 세번에 걸쳐 공매도 증거금</div><div class=post>[naver -1.00] 야선이 +1.6% , 나닥 -2.37% 뚜껑 열어 보니 한국이 전세계중 과폭락,&lt;br&gt;오픈AI발 악재는 앤트로픽이 상쇄, 샌디 양전으로 반도체 일부 우려 해소,&lt;br&gt;오픈AI 우려는 어느정도 예상했던 문제인데 크게 부각, 제미나이는 매출 증가.&lt;br&gt;나닥 예상 범위내 하락에 장막판 살짝</div><div class=post>[naver -1.00] 오늘 주가 왜 갑자기 폭락했읅까? 오늘 주가 왜 갑자기 폭락했을까?&lt;br&gt;오늘 밤 한국시간&lt;br&gt;10시 30분 &#x27;미국 고용지표&#x27; 발표예정&lt;br&gt;쉽게 정리해 드립니다&lt;br&gt;오늘 아침만 해도 삼성전자(21만 원대)&amp;middot;SK하이닉스(143만 원대)가 3~7%씩 시원하게 오르길래 &amp;q</div>
+      <h3 style="margin-top:12px">News (Exa; Google News RSS when no key)</h3><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMirAFBVV95cUxOS08tX1RzZ2FzNDhkUzEzWjcwMkZwMFoteFVROUNZZjFjMkkyWFhwZHhjcjZEOURnTTlSb0xQZzJ1Tzl1YW1aSTJYMlNMWGx5VERld1JRY1RiOW85Yl9raUdKWEQ2dHQ4NnUwb29FQlFFR250Q2dwREFraXdFUUZ3ZlBEaGJZUnlEUERSMmd4b0hLeF90UTNpR1d5Zk5kMnhlYXVCNXVacHc2TTZB?oc=5' target=_blank rel=noopener>Why is Samsung Electronics stock sliding today? - Investing.com</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZEVJeUVzN2dYbVZ0eWphakRQSEczTGpadzhKanFod0ZDY1lXSDdlQUFLZEtKdUtaRk1aM2lONWVkSFJkOE9WY2VMT2Ntb01fSEZ6RFlTLXF3SEd1Y1Y5anRTSy0tbUc2TUtWUmR2eUQ1MVRtUk1Jb1pOeUZWRDhkTWRWd0k2UUlSQ1ppcTBGQlRldEVoLWhwOEN6dWtfX0ZKYTB4Vy15ZzU?oc=5' target=_blank rel=noopener>Is Samsung Electronics (KOSE:A005930) Trading At A Discount After Export Curbs? - Yahoo Finance</a></div><div class=post>[google-news-rss +0.86] <a href='https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSlFNY0U0T1ljNm5Va0pYZ0hOck1jd1ptU2tkV1kzUWNicXNjNXA5dmUzcnB1Wll1WHBCMFF4Sm5lZFlWS1FCZ0xYaU5zWlZaOEhzNkdpNzh5ZDJDQlhfdmRyOTZJczRQdTRvM1E1akpIZU9LOTg2UTktUHhVblJ5XzRvUlZJMzkxeUI5bV9iWmR3eEY2X1JWblhMbDFxbkVuQzRDNEZJcU1lVDZmLWZybXZIN2J3XzdKeFZR?oc=5' target=_blank rel=noopener>Samsung Electronics Stocks Jump 7.04% as Kospi Posts 6% Surge - TradingView</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMijgFBVV95cUxQeXlXcHNHaTVtRmViMjF1Smxjdlhxb3FwdHRyMTMzdTY0N2ZuanVFOFRvNlR0aHdFV09RaG13enVLUVAtd0Q3TUxQNWd0cG5oY3VabUs0SDFqQXJ5TEN2X1kzbWVMUk8xY251WENkNGxHNGM0SzI4c3ZmOGNrSzhicTVMR3pyckZLbllJNExn?oc=5' target=_blank rel=noopener>Buffett Says He Probably Made Hundreds of Millions on Samsung Electronics - 조선일보</a></div></div><div class=card><h3>000660.KS · SK hynix
+      <span class='tag Bullish' style='float:right'>Bullish</span></h3>
+      <div class=kv>
+        <span>Price</span><span>1,253,000 KRW (bar 2026-12-04, -6.28%)</span>
+        <span>n+1 forecast</span><span><b>1,267,888</b> (+1.19%;
+          technical only +0.19%)</span>
+        <span>Sentiment</span><span>social 0.04 · news 0.15 · blended 0.07
+          · trend -0.11</span>
+        <span>Since last close</span><span>-0.06 (601 posts after the 2026-12-04 close)</span>
+        <span>Support / Resistance</span><span>1,186,603 / 1,314,125 (pivot 1,309,667)</span>
+        <span>Crowd price magnets</span><span>1,100,000, 1,200,000, 1,300,000</span>
+        <span>Position</span><span>LONG · stop 1,159,937 · target 1,314,125 · R:R 0.7</span>
+        <span>Sources</span><span>daum, naver (2,423 posts)</span>
+      </div>
+      <h3 style="margin-top:12px">Most influential posts</h3><div class=post>[naver -0.99] 아니 야선 1프로 올랐다고 생각하는거야?? 차트 제대로 안보냐?&lt;br&gt;4일 저녁 6시에 6프로 넘게 떡락하고 시작한게&lt;br&gt;1프로 좀 오르고 마감한건데&lt;br&gt;중요한건 선물마감후에 미국 앱장이 개떡락했다는거야&lt;br&gt;심지어 기술주 취급받는 비트코인도 개떡락&lt;br&gt;걍 검은 월요일 확정임</div><div class=post>[naver -0.99] 한국 야간선물이 상승한 4가지 구체적 이유 한국 야간선물이 상승한 4가지 구체적 이유&lt;br&gt;1. 금요일 주간장의 &#x27;오픈AI 쇼크&#x27; 과도 선반영&lt;br&gt;월스트리트저널(WSJ)의 오픈AI 매출 정체 보도가 한국 정규장 진행 중(오전 11시 이후)에 반영되면서 코스피는 장중 고점(5,682.5</div><div class=post>[naver -0.91] 비트코인이 폭락하면 하이닉스는 더 날라가지 답답하네  지금 비트코인이 폭락하는 이유가 클로드 인공지능이 비트코인 암호를 풀지도 모른다는 소문때문이잖아&lt;br&gt;그래서 지금 미국에서 사이버 보안주는 상승하고 있는거고&lt;br&gt;그렇다면? 사이버 보안주가 인공지능 해킹을 막으려면 당연히 메모리가 필</div>
+      <h3 style="margin-top:12px">News (Exa; Google News RSS when no key)</h3><div class=post>[google-news-rss +0.46] <a href='https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdKaDhXcENXUUVoT20yT05OZmhreVlkcTFqSFpzeFRpenI2WkFzaGIzYXZIVUw5SUptemFlOVU3ZVYxYm10eXpVbTE1ZW9Cb1hVMGh6M21tLUItVlliSnNKRThOdi16RE1tSE94RF9IWkhhc29uVjhEd0ROVnJUMEdPVElYa3hsYmxzYVhKSVpTSllQTmNlaHBUQmR5M3JsSjBFWVNjcTllcGJlQk9XSDhyLTV0eTlmZ2VSbF9XWEFCRVdwWnpNUEp3b3IxTVFzRXd6NVRhTTBNaWJWd2cwdHJEX0V2cU1GUnc?oc=5' target=_blank rel=noopener>Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia&#x27;s Huang hearings - Yahoo Finance</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMivAFBVV95cUxQOUp6RVhPMzJRaDR1cUtpZE84OWRFWlQ2cGVEUmlpazJmcURrbjJvWS1QaHI0eF8tYlFCYU5xWURnSm9XV1dISTUxN3hSbF9GM2NZbnpSV0pKUlpJNE5tYVFNb1hfRjVaQlpiaE9zZm9ZSnJqQWVLajhzTXIxYWpFVFA0MVNmbWNvck12MEpJYndFR2g5RGNrUVZwdFN4MHFSYUxTU0tBNGVxUzI1TzhpWFJGSHVCbndYWEFNeg?oc=5' target=_blank rel=noopener>Micron, Sandisk, or SK Hynix? One Memory Stock Stands Out Under 4 Times Earnings - The Motley Fool</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMingFBVV95cUxNR0RiejlvNHhDTnlMSU95RE9lVDN2S29DQms3OXBiMTJ4SjhXZzFGWjVjeUpRLWYwZUhtem1KZ3FKaFhiSUpYVDBNVUlVYmtTTmVybnFXODB0TU9taWI2Qkp0RGxhdmZEQUJ3RV91bFQ0Y293M3c0SXdjc0tVbG9sSVNqME9HcXE1NnN0NElvelh5MklrREVTY3lrU2x1dw?oc=5' target=_blank rel=noopener>Why is SK Hynix stock sliding today? - Investing.com</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQnhFMWJ1WlhXdV9BWjlZV21MeTJrWnRvSzRLZ3hsbndzelFTWkd1Tmw1VjZNdWJyVTd0Y0MzOGZlaEQtbHd6QTF4cERTdUZFd2JTMHIyeE05aFIxZ2VJTG52NDlhdlZUMnF2d3l1cjVWXzdoNTVrbkQ5TlR0YkZvdTlYRmlmOEpNWlRtbGRKN0YzLTlnaXhVSkY3NkUwQ2FDUFVhbFhQR3pXZDdxZW4waEs5YlNlSVNpUm92YlZPSVVBdUpuM0hsUEdJMGwzaWxZMk1MUlhQMjVscGpxdVlSdVQ4ZG1xMnVaSUZ3alE1bw?oc=5' target=_blank rel=noopener>Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor - MarketWatch</a></div></div><div class=card><h3>035420.KS · NAVER
+      <span class='tag Neutral' style='float:right'>Neutral</span></h3>
+      <div class=kv>
+        <span>Price</span><span>162,200 KRW (bar 2026-12-04, -4.36%)</span>
+        <span>n+1 forecast</span><span><b>163,114</b> (+0.56%;
+          technical only +0.36%)</span>
+        <span>Sentiment</span><span>social 0.03 · news -0.10 · blended -0.01
+          · trend 0.02</span>
+        <span>Since last close</span><span>-0.06 (402 posts after the 2026-12-04 close)</span>
+        <span>Support / Resistance</span><span>144,900 / 166,000 (pivot 165,767)</span>
+        <span>Crowd price magnets</span><span>170,000, 160,000, 180,000</span>
+        <span>Position</span><span>FLAT: model and crowd disagree, or the edge is below noise</span>
+        <span>Sources</span><span>naver (2,251 posts)</span>
+      </div>
+      <h3 style="margin-top:12px">Most influential posts</h3><div class=post>[naver +0.94] (속보) 상한가 뉴스 데이터센터 대장주 네이버 가즈아</div><div class=post>[naver -0.96] 네이버 ir 하면 폭락하는 이유 이 회사 돌  &amp;gt; 머리 들은 ir  하면서 어디 회사 인수 하거나 듣보잡 회사 투자 한다거나&lt;br&gt;쓸데 없는 소리만 해서 폭락 시킴&lt;br&gt;내일 또 뻔함 갑자기 몇천억 투자해서 어디 당근회사인수한다고 해라&lt;br&gt;이런 애들이 회사 이끌어 가니 회사가 골</div><div class=post>[naver +0.96] 네이버 두나무 합병실패 거의확정 네이버 파이낸셜은 두나무 지분 매수청구권 가격 약44만원입니다.&lt;br&gt;지금 주식가격은 18만원쯤입니다. 바보가 아니라면 청구권 가격을 행사하고&lt;br&gt;소액주주만 38% 입니다.&lt;br&gt;8%(1조2000억)만 매수 청구권 행사하면 파기입니다.&lt;br&gt;금융권도 매</div>
+      <h3 style="margin-top:12px">News (Exa; Google News RSS when no key)</h3><div class=post>[google-news-rss -0.80] <a href='https://news.google.com/rss/articles/CBMixgFBVV95cUxQNEw2OVdXYXpIa1Fnc2NTeGk5b3laY2pha1VoNGk3VGo1SHZKN05WQ2kzM2txc1VZMzdub2V2b3czWVQyZ0FkeTE2dDUwMjJXSmpYWUxKYUxqRUZzQ2Rwc1dEWmZZMmRMTmVDekt6a21RcXJ6UFNvT2dqWU10eTBsUy1saF9aMnYxQkR4RHNDZng4dXdhNWY3WnU4Vmg3VXNSUTc1Z3hTRkR1bVhOSGlZdXpwQVVVUFBheloxdDlza252dU5JUnc?oc=5' target=_blank rel=noopener>Avista (NYSE:AVA) Stock Slips After a Downgrade on Valuation and a Pending Washington Rate Case - kalkine.com</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMiiAFBVV95cUxORnhqaks2emZaVjVLQlVOYlN5bUxqaW9Xbm10M1kzS2J5aGtJbTdEbVVlOTB6UmpSYVlvR0lMMjUyYW51eF9HVXRJdUYtZlVWckl2cXd0ZjJ5dTZlWTNyNUFpdnh5VTJaeGh6amtZOGl5QWYwdFIzTFlzVzlDNnNCbHp0QTZPUkxQ?oc=5' target=_blank rel=noopener>Fair Trade Commission Set to Announce Naver-Dunamu Merger Review - 조선일보</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE5BR2M4MmlmMzVVSjczVmMtMFExcmw1eWlhOWZiWnZwcDZWN05BOXlQWXJoYjBFMUN6bkxNdy12YkRYQVRNMHhqOXcwQjV0NS1CY243cVpVNy1ZT0hpSFhsYU1zTVJQVEVjbWhKRFBxakhRM0ZBUU5yQ29Ya2JKZFE?oc=5' target=_blank rel=noopener>Naver, Kakao gear up for AI agent battle with home-field advantage - KED Global</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ0ZsQUJHOGszNEhDVU92N01xSkpVT2MxWndfSjdYY2c3M3JTSnhJc0hiQzQwdFBocmhVcHNpTHRhcHExRl83OEkwQTZlTHB0R0VQRDlVb2lUeHc3b3VMRTRveXFKb3ZLR2hya2pTODdmRkFiWEpEdzJ1amo4YkR4LTJwb2JzV1BVdnRiSG9sVzFWdk4wb0lHRVZqWkJFNHM2eWRVZWd0bjFtS0NIZUpJa3pyZjBaMllkYndKcjBGZVdLeFE1cmNZQUNsZw?oc=5' target=_blank rel=noopener>Upbit parent co-founder tenders resignation over regulatory hurdles - TradingView</a></div></div><div class=card><h3>005380.KS · Hyundai Motor
+      <span class='tag Neutral' style='float:right'>Neutral</span></h3>
+      <div class=kv>
+        <span>Price</span><span>269,500 KRW (bar 2026-12-04, -3.75%)</span>
+        <span>n+1 forecast</span><span><b>267,643</b> (-0.69%;
+          technical only +0.42%)</span>
+        <span>Sentiment</span><span>social 0.07 · news 0.00 · blended 0.05
+          · trend -0.01</span>
+        <span>Since last close</span><span>0.04 (187 posts after the 2026-12-04 close)</span>
+        <span>Support / Resistance</span><span>264,918 / 281,259 (pivot 277,500)</span>
+        <span>Crowd price magnets</span><span>300,000, 280,000, 270,000</span>
+        <span>Position</span><span>FLAT: model and crowd disagree, or the edge is below noise</span>
+        <span>Sources</span><span>daum, naver (2,071 posts)</span>
+      </div>
+      <h3 style="margin-top:12px">Most influential posts</h3><div class=post>[naver +0.96] 월요일 떡상 일단&lt;br&gt;팔 놈 다 팔았고&lt;br&gt;털릴 놈들 다 털렸다.&lt;br&gt;반도체 대안은 결국 자동차, 로봇이다.&lt;br&gt;몽구형 이슈도 있고...&lt;br&gt;몽구형 눈 감는날 무조건 상한가 찍는다.</div><div class=post>[naver -0.64] 평단 72층인데 올해안에 구조대 오나요??? 제발 온다고 해주세요 ㅠㅠㅠㅠㅠㅠㅠ</div><div class=post>[naver +0.76] 월요일 아침 상승출발 나스닥도 오픈 AI 실적때문에  2.37% 하락마감 했다. 우리증시는 이미 오픈AI 실적 금요일에 선반영되어 5% 넘게 빠졌다. 국내 코스피 야간선울 지수는 1.6% 상승 마감했다.&lt;br&gt;이 의미는 월요일 아침 상승출발한다는 의미다.</div>
+      <h3 style="margin-top:12px">News (Exa; Google News RSS when no key)</h3><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMimAFBVV95cUxQaW1ub3pKUnZDbzNJaGsxdGR6M2dqeVYyaFd4UDRfRlJwMGtMSlRVUFB4NFRJcko5Xy1DZXNqLXQ1UTdnanFLYWtzcHBqX01CUGY0TFI2VTA1eU11LVI1Tm00OXh6a1NvRktycWlwYnhEeXZpaHRoeGtVeHcwU3hlaU5rVEFRS3h6VThrMjF5ZmRLYTVnUWxKMQ?oc=5' target=_blank rel=noopener>Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation - Yahoo Finance</a></div><div class=post>[google-news-rss +0.38] <a href='https://news.google.com/rss/articles/CBMiywFBVV95cUxPeHZ1NGlST0FEc0U0M1hPWEpVMVRtR05Yb3NLUkM1bnY3N1Fja2FSY1NKbXdnTWJDM21VSWlfaFlfUUtqUnZOS0tvMW10Y1h2R0R0clV6S1U0UXd2VTRjZWg4THlyczNNb3RFQlR3dlhTMUNnNGVkNWJscmU5aURfVnJWRktpUjlfZWo3djJKU1YyY0Jlb3ZmenNYS3VjU2pMYTZ0aEdYcjRNZV9oUy1hdUJ3ZERWVDBWNjFNOWljUTRyVnk4WkZmUy04aw?oc=5' target=_blank rel=noopener>Hyundai Motor shares rise as automaker opens new EV factory in South Korea - Investing.com</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOTmpFQ2lTdWVkV2ZoX0dLSG1mbkdnY2ROc0YxdHJEZ1FURjF6eGRyZXBmTFZZSzZOVEFVZWxlbm1mTXN3bHNkTUdFOUtRVmpiUk1jRzNYOTNsYVVUUGJKXzNMblo?oc=5' target=_blank rel=noopener>Hyundai Motor (HYMLF) Stock Chart and Price History 2026 - MarketBeat</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OVUpLcGF6ZDllNVZYZnVDT19tb1NNcVpGRVIwSVB1NFczTXZGb010cUwxTmFzSWV2VVIwRnV3NkFOal9WNWJRc2NydzF4ZkE?oc=5' target=_blank rel=noopener>“Hyundai Mobis Stock to Directly Reflect Hyundai Motor Group’s Robotics Business” ... Samsung Securities Maintains Hyundai Mobis Target Price at 500,000 Won - 매일경제</a></div></div><div class=card><h3>035720.KS · Kakao
+      <span class='tag Neutral' style='float:right'>Neutral</span></h3>
+      <div class=kv>
+        <span>Price</span><span>30,450 KRW (bar 2026-12-04, -4.09%)</span>
+        <span>n+1 forecast</span><span><b>30,873</b> (+1.39%;
+          technical only +0.50%)</span>
+        <span>Sentiment</span><span>social 0.01 · news -0.06 · blended -0.01
+          · trend -0.09</span>
+        <span>Since last close</span><span>-0.14 (69 posts after the 2026-12-04 close)</span>
+        <span>Support / Resistance</span><span>28,350 / 32,886 (pivot 30,950)</span>
+        <span>Crowd price magnets</span><span>30,000, 32,000, 28,000</span>
+        <span>Position</span><span>LONG · stop 28,041 · target 32,886 · R:R 1.0</span>
+        <span>Sources</span><span>daum, naver (1,071 posts)</span>
+      </div>
+      <h3 style="margin-top:12px">Most influential posts</h3><div class=post>[naver -0.91] 개미들의 몸부림 카카오를 욕하고&lt;br&gt;분할반대를&lt;br&gt;외치고...&lt;br&gt;뱀수 완전 무죄인데&lt;br&gt;주가가&lt;br&gt;이 모양이냐고&lt;br&gt;한탄하고&lt;br&gt;정신아 물러나라 해도&lt;br&gt;카카오는 제 갈길을&lt;br&gt;간다. 하락의 길!!!!&lt;br&gt;AI투자에 독창성과&lt;br&gt;독특함이 없고&lt;br&gt;이미 기존에 있던</div><div class=post>[naver +0.76] 범수무죄확정 불확실제거&lt;br&gt;월욜불기둥</div><div class=post>[naver +1.00] ■■■■■범수가 이겼다~~월요일 상한가 가자 ■■■■■■ 1등 났다 ~범수 화이팅 기념~■~상한가라네&lt;br&gt;■■■■■불확실성 해소로~~기업발전 하자~~■ 축하&lt;br&gt;■■■오늘은 얘만 못갔다~~가자고 이젠</div>
+      <h3 style="margin-top:12px">News (Exa; Google News RSS when no key)</h3><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMid0FVX3lxTE5RUVlQWW90Y2ljaTEwMmZ3VW43WHRCZnRjbGNuM1E2bWVGUjJfam1OdWY1ZlRuZkRldHNPZUh6UXcwRGpiWkcwWDgyOHNqRzc2eHZpUnczT3pzSlVqdGpLZjZkSUJNbS03NWt0SEpmb0lzdnVwZ1c4?oc=5' target=_blank rel=noopener>Kakao founder Kim Beom-su’s acquittal in SM Entertainment stock manipulation case becomes final - KED Global</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZWdncXRBckg0WlNNWHhmMG8yMXM3cExkaHdERERNMy1TRkVkMWZjRUpvY1YwLWpyeW1WdDd6MktYdmxRX19yTzhYWVRYOV94ZWJJMlRiekdndFo2WndIbUhqWGNCT3VKazlCWkFDS1d0TE5SVENFYVVQS0Z4dkJCbmUzX3MwbHRoTnN6SGZlbG5lX20tUG51dWtBTXN2T3NVMXljMGdNcG9ZLU42WGJSLVNLRWFmOGpUajlzeG1Nejh2azFCZWdaUdIBzgFBVV95cUxNWkZVaXRVdmc1a2JOdmxxUmlQZExMMmdBTHhibnJvbDRNUUhpYlU2SmY4S051NkVYSEpJZUF1Z3JTWmFOV0tCNzdXbFJhLUtkTE1CLWUxUlJQeksxMVg4bEZOdG5xYW5tR0g1M2hBa0xzRFV5QXV0aTdhdVhsUzJtMFlMZWgxRHNWZEpnbm9YeHpEWGxndERhT1RCSFpqblNXalg0a3gtRVpMT2VxSXBxWWJrRTZscDdIOXFkQ3VEZG1ocnkxdFRkeGZ1TGl2dw?oc=5' target=_blank rel=noopener>Kakao founder&#x27;s acquittal finalized as prosecutors decide not to appeal - The Korea Times</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNzU2UkI5WXFLbkFQYjZaOVJNbUlrdzB2aG9HcDUyX0ZXTVhHUWlfNXZnQVFzS3hzMGpIb1NvV0NYSlFOY29UVmJLUHQ5ZTd5REU5SHY1Sm1BcUZEcmxzNWJJX2hGMkU3SDlTVVJKSkZoMURsbTBITmpPQTVZS3gtSmpxaGV2V09E?oc=5' target=_blank rel=noopener>Kakao Shareholders Threaten Auditor Action Over Spin-off Silence - 조선일보</a></div><div class=post>[google-news-rss +0.00] <a href='https://news.google.com/rss/articles/CBMibkFVX3lxTE1sdFdaMnVBZDR0VmhUSHM1NkEtSGxWUWhPb2lZalZKVWpScjBCc19WSE8tSGhNdXNycWZSTDh4YWE1S0JWTmlUWmZJblI4Z2NGMU5VT3IzS1dKNXQ5MkZsaXFScWQ4bDlNSHMxdEdn?oc=5' target=_blank rel=noopener>Kakao Founder Kim Beom-su Acquitted in SM Stock Manipulation Case - news.sbs.co.kr</a></div></div></div>
+<div class="card note">Method: posts are aligned to price bars by UTC timestamp. A post counts toward the first session whose close
+(HKEX 08:10 UTC, KRX 06:30 UTC) is at or after it. The n+1 model is a technical Ridge fitted on 2 years of bars plus
+a heavily regularised sentiment overlay fitted on the residuals inside the scrape window. Positions need the model
+and the crowd to agree and the edge to clear 0.25σ. Stops and targets come from swing-pivot support and resistance.</div>
+</div><script>const DATA={"HKEX": {"empty": true, "m": {"names": ["3690.HK", "1810.HK", "0005.HK", "9988.HK", "0700.HK"], "vals": [0.0, 0.0, 0.0, 0.0, 0.0]}, "s": {"names": ["0700.HK", "9988.HK", "0005.HK", "1810.HK", "3690.HK"], "vals": [-0.1718, -0.0066, 0.0728, 0.0728, 0.1007], "range": [-0.3, 0.3]}, "daily": [], "oos": {"x": [-0.00013, -0.00014, 0.00037, 6e-05, 4e-05, 0.0, 0.00014, 0.00038, 0.00037, 0.00021, -0.00011, 4e-05, 0.00033, 3e-05, 0.00011, -0.00021, -0.00017, 4e-05, 5e-05, -9e-05], "y": [-0.0046, -0.02561, -0.03967, -0.042, -0.01854, 0.00693, -0.01429, -0.02884, 0.00529, -0.00744, 0.0107, -0.00928, -0.01926, -0.02331, -0.00577, -0.02269, -0.02165, -0.01718, -0.0154, -0.02842], "t": ["0005.HK 11-30", "0700.HK 11-30", "1810.HK 11-30", "3690.HK 11-30", "9988.HK 11-30", "0005.HK 12-01", "0700.HK 12-01", "1810.HK 12-01", "3690.HK 12-01", "9988.HK 12-01", "0005.HK 12-02", "0700.HK 12-02", "1810.HK 12-02", "3690.HK 12-02", "9988.HK 12-02", "0005.HK 12-03", "0700.HK 12-03", "1810.HK 12-03", "3690.HK 12-03", "9988.HK 12-03"]}}, "KRX": {"empty": false, "m": {"names": ["035720.KS", "005380.KS", "035420.KS", "000660.KS", "005930.KS"], "vals": [1006.1, 3367.1, 4177.7, 27166.4, 28076.0]}, "s": {"names": ["035720.KS", "035420.KS", "005930.KS", "005380.KS", "000660.KS"], "vals": [-0.0111, -0.0082, 0.0331, 0.0457, 0.0719], "range": [-0.3, 0.3]}, "daily": [{"name": "005930.KS", "x": ["2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"], "y": [0.0207, 0.0827, 0.0193, 0.0857, 0.1326, 0.0447]}, {"name": "000660.KS", "x": ["2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"], "y": [0.1144, 0.1389, -0.0065, 0.0611, 0.0987, -0.0126]}, {"name": "035420.KS", "x": ["2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"], "y": [0.0518, 0.0623, 0.0707, 0.0336, 0.0339, 0.0497]}, {"name": "005380.KS", "x": ["2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"], "y": [0.0534, 0.0595, 0.0513, -0.0054, 0.1356, 0.123]}, {"name": "035720.KS", "x": ["2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"], "y": [0.0232, 0.0875, 0.0224, -0.0665, 0.059, -0.0318]}], "oos": {"x": [-0.008, -0.0057, -0.00596, -0.00536, -0.00346, -0.00651, 0.00398, -0.00414, -0.00309, 0.00138, -0.00443, 0.0038, -0.0063, 0.00212, 0.01202, -0.01089, -0.01122, -0.01311, -0.00326, -0.00367], "y": [0.01859, -0.00709, 0.00782, 0.00244, -0.01587, 0.0246, -0.02321, 0.0119, 0.00972, 0.01129, 0.03563, 0.02377, 0.02813, 0.02046, 0.01276, -0.06283, -0.0375, -0.0607, -0.04363, -0.04094], "t": ["000660.KS 11-30", "005380.KS 11-30", "005930.KS 11-30", "035420.KS 11-30", "035720.KS 11-30", "000660.KS 12-01", "005380.KS 12-01", "005930.KS 12-01", "035420.KS 12-01", "035720.KS 12-01", "000660.KS 12-02", "005380.KS 12-02", "005930.KS 12-02", "035420.KS 12-02", "035720.KS 12-02", "000660.KS 12-03", "005380.KS 12-03", "005930.KS 12-03", "035420.KS 12-03", "035720.KS 12-03"]}}};
+const css = n => getComputedStyle(document.querySelector('.viz-root')).getPropertyValue(n).trim();
+function layout(extra){return Object.assign({margin:{l:110,r:20,t:10,b:40},paper_bgcolor:'rgba(0,0,0,0)',
+ plot_bgcolor:'rgba(0,0,0,0)',font:{color:css('--text-secondary'),size:12},
+ xaxis:{gridcolor:css('--grid'),zerolinecolor:css('--axis'),linecolor:css('--axis')},
+ yaxis:{gridcolor:css('--grid'),zerolinecolor:css('--axis'),linecolor:css('--axis'),automargin:true},
+ hoverlabel:{bgcolor:css('--surface-1'),font:{color:css('--text-primary')}},showlegend:false},extra||{})}
+const cfg={displayModeBar:false,responsive:true};
+function draw(){
+ for (const [ex,d] of Object.entries(DATA)){
+  if (!d.empty){
+  // mentions, sorted
+  Plotly.react('m_'+ex,[{type:'bar',orientation:'h',y:d.m.names,x:d.m.vals,marker:{color:css('--s1')},
+   text:d.m.vals.map(v=>v.toLocaleString(undefined,{maximumFractionDigits:0})),textposition:'outside',
+   cliponaxis:false,hovertemplate:'%{y}<br>est. mentions %{x:,.0f}<extra></extra>'}],
+   layout({xaxis:{title:'Estimated mentions (10 days)',gridcolor:css('--grid')},bargap:0.35}),cfg);
+  // sentiment, diverging
+  Plotly.react('s_'+ex,[{type:'bar',orientation:'h',y:d.s.names,x:d.s.vals,
+   marker:{color:d.s.vals.map(v=>v>0.05?css('--bull'):(v<-0.05?css('--bear'):css('--neutral')))},
+   text:d.s.vals.map(v=>(v>0.05?'▲ ':v<-0.05?'▼ ':'● ')+v.toFixed(2)),textposition:'outside',cliponaxis:false,
+   hovertemplate:'%{y}<br>net sentiment %{x:.3f}<extra></extra>'}],
+   layout({xaxis:{title:'Net sentiment (−1 bearish … +1 bullish)',range:d.s.range,gridcolor:css('--grid'),
+   zerolinecolor:css('--axis'),zerolinewidth:2},bargap:0.35}),cfg);
+  // daily sentiment lines
+  const cols=['--s1','--s2','--s3','--s4','--s5'];
+  Plotly.react('d_'+ex,d.daily.map((t,i)=>({type:'scatter',mode:'lines+markers',name:t.name,x:t.x,y:t.y,
+   line:{width:2,color:css(cols[i%5])},marker:{size:8,color:css(cols[i%5]),line:{width:2,color:css('--surface-1')}},
+   hovertemplate:t.name+' · %{x}<br>sentiment %{y:.3f}<extra></extra>'})),
+   layout({margin:{l:50,r:20,t:10,b:40},showlegend:true,legend:{orientation:'h',y:1.12},hovermode:'x unified',
+   yaxis:{title:'Weighted sentiment',gridcolor:css('--grid'),zerolinecolor:css('--axis')}}),cfg);
+  }
+  // out-of-sample predicted vs actual
+  if (d.oos.x.length){
+   const lim=Math.max(...d.oos.x.map(Math.abs),...d.oos.y.map(Math.abs))*1.1;
+   Plotly.react('o_'+ex,[{type:'scatter',mode:'lines',x:[-lim,lim],y:[-lim,lim],line:{color:css('--axis'),dash:'dot',width:1},hoverinfo:'skip'},
+    {type:'scatter',mode:'markers',x:d.oos.x,y:d.oos.y,text:d.oos.t,marker:{size:9,color:css('--s1'),
+    line:{width:2,color:css('--surface-1')}},hovertemplate:'%{text}<br>predicted %{x:.2%}<br>actual %{y:.2%}<extra></extra>'}],
+    layout({margin:{l:60,r:20,t:10,b:45},xaxis:{title:'Predicted next-day return',tickformat:'.1%',gridcolor:css('--grid'),zerolinecolor:css('--axis')},
+    yaxis:{title:'Actual',tickformat:'.1%',gridcolor:css('--grid'),zerolinecolor:css('--axis')}}),cfg);
+  }
+ }
+}
+document.addEventListener('DOMContentLoaded',draw);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
+function toggleTheme(){const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':
+ matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=dark?'light':'dark';draw();}
+</script></body></html>
