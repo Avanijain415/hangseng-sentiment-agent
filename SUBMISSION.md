@@ -7,7 +7,7 @@ Hi Gilad,
 
 Thank you for the assignment. Here is my submission for the sentiment price prediction agent.
 
-**Repository:** <GITHUB_REPO_URL>
+**Repository:** https://github.com/Avanijain415/hangseng-sentiment-agent
 
 **What it does**
 - Scrapes 10 days of retail posts for 5 HKEX stocks (LIHKG + Telegram) and 5 KRX stocks
@@ -39,4 +39,4 @@ python run.py
 ```
 
 Best regards,
-<YOUR_NAME>
+Avani
